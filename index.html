@@ -844,7 +844,9 @@ body.touch #stickL:not(.live){opacity:0}
 /* v508: the dodge button where the Meca one sits - left of the resting fire thumb, a bit larger than the others */
 .tb.dodge{width:calc(var(--tbs) * 1.12);height:calc(var(--tbs) * 1.12);right:calc(env(safe-area-inset-right,0px) + 40.9vmin);bottom:calc(env(safe-area-inset-bottom,0px) + 9.5vmin);top:auto;left:auto;transform:translate(50%,50%)}
 /* v240: pick-up sits left of the smoke button and a little lower, out from under the resting thumb */
-.tb.use{width:var(--tbs);height:var(--tbs);right:calc(var(--fr) + (var(--tbs) + var(--gap)) * 2);bottom:calc(var(--colB) + (var(--tbs) + var(--gap)) * 0.45)}
+/* v611: pick-up moves to the move thumb - up and right of where the stick rests, clear of the status panel */
+.tb.use{width:var(--tbs);height:var(--tbs);left:calc(env(safe-area-inset-left,0px) + min(50vmin,230px));right:auto;bottom:calc(env(safe-area-inset-bottom,0px) + min(34vmin,150px));top:auto}
+@media (max-aspect-ratio:5/4){.tb.use{left:calc(env(safe-area-inset-left,0px) + 40vmin);bottom:calc(env(safe-area-inset-bottom,0px) + 9.5vmin);transform:translate(-50%,50%)}}   /* v611: on a near-square screen the controls sit in the band under the game - pick-up goes between the stick and dodge */
 .tb.nade{width:var(--tbs);height:var(--tbs);right:var(--fr);bottom:calc(var(--colB) + var(--tbs) + var(--gap))}
 .tb.smoke{width:var(--tbs);height:var(--tbs);right:calc(var(--fr) + var(--tbs) + var(--gap));bottom:calc(var(--colB) + var(--tbs) + var(--gap))}
 body.touch .tb.use:not(.live){opacity:0!important;pointer-events:none}
